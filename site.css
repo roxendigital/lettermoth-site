@@ -205,10 +205,6 @@ h2 { font-size: clamp(2.125rem, 5vw, 3.5rem); line-height: 1.04; }
 .closing p { margin: 20px auto 0; max-width: 38ch; font-size: 1.25rem; color: #e6e3ff; }
 .closing .actions { justify-content: center; margin-top: 34px; }
 
-.contact { background: #fff; padding: 72px 0; }
-.contact .wrap { display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; justify-content: space-between; }
-.contact h2 { font-size: clamp(1.75rem, 3.6vw, 2.5rem); }
-.contact p { margin-top: 10px; color: var(--muted); max-width: 46ch; }
 
 footer { position: relative; overflow: hidden; background: var(--ink); color: #cfd0ea; padding: 72px 0 0; font-size: 1rem; isolation: isolate; }
 footer::before { content: ""; position: absolute; inset: -40% -10% auto auto; width: 70%; aspect-ratio: 1; background: radial-gradient(closest-side, rgba(112, 98, 255, 0.38), transparent); z-index: -1; pointer-events: none; }
