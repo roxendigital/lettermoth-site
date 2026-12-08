@@ -1,6 +1,8 @@
-/* Lettermoth site. Colours come from the app (src/theme/tokens.ts). Type: Plus Jakarta Sans for headings and Inter for text, the same pair as roxendigital.com, both self-hosted (SIL OFL). */
-@font-face { font-family: "Jakarta"; src: url("fonts/jakarta.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
-@font-face { font-family: "Inter Local"; src: url("fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+/* Lettermoth site. Colours come from the app (src/theme/tokens.ts). Type: Plus Jakarta Sans, with Instrument Serif italic for accent words. Same as the Sysdia and Noor sites. Self-hosted (SIL OFL). */
+@font-face { font-family: "Plus Jakarta Sans"; src: url("fonts/PlusJakartaSans-600.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("fonts/PlusJakartaSans-700.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("fonts/PlusJakartaSans-800.ttf") format("truetype"); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
 
 :root {
   --accent: #4b3fd6;
@@ -22,9 +24,9 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body { margin: 0; font: 400 1.125rem/1.6 "Inter Local", system-ui, sans-serif; color: var(--ink); background: var(--white); -webkit-font-smoothing: antialiased; }
+body { margin: 0; font: 600 1.0625rem/1.6 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--white); -webkit-font-smoothing: antialiased; word-spacing: 0.03em; }
 img { max-width: 100%; display: block; }
-h1, h2, h3 { font-family: "Jakarta", system-ui, sans-serif; font-weight: 700; margin: 0; letter-spacing: -0.022em; word-spacing: 0.05em; text-wrap: balance; }
+h1, h2, h3 { font-weight: 800; margin: 0; letter-spacing: -0.03em; word-spacing: 0.08em; text-wrap: balance; }
 p { margin: 0; text-wrap: pretty; }
 a { color: var(--accent); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
@@ -34,7 +36,7 @@ a { color: var(--accent); }
 .skip:focus { left: 12px; }
 
 /* Buttons and chips: one look everywhere */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: var(--accent); color: #fff; font: 700 1.0625rem/1 "Inter Local", sans-serif; text-decoration: none; border: 0; cursor: pointer; transition: transform 0.25s var(--ease), background 0.2s; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: var(--accent); color: #fff; font: 700 1.0625rem/1 "Plus Jakarta Sans", sans-serif; text-decoration: none; border: 0; cursor: pointer; transition: transform 0.25s var(--ease), background 0.2s; }
 .btn:hover { background: var(--accent-deep); transform: translateY(-2px); }
 .btn:active { transform: translateY(0); }
 .btn.light { background: #fff; color: var(--ink); }
@@ -58,8 +60,9 @@ a { color: var(--accent); }
 /* Hero */
 .hero { position: relative; overflow: hidden; background: radial-gradient(120% 90% at 78% 12%, var(--tint-mid) 0%, var(--tint) 46%, #fff 100%); padding: 56px 0 40px; }
 .hero .wrap { display: grid; gap: 24px; grid-template-columns: 1fr; align-items: center; }
-.hero h1 { font-weight: 700; word-spacing: 0.06em; font-size: clamp(2.9rem, 8.4vw, 5.75rem); line-height: 0.98; letter-spacing: -0.03em; }
-.hero h1 em { font-style: normal; color: var(--accent); display: block; }
+.hero h1 { font-weight: 800; font-size: clamp(2.9rem, 8.4vw, 5.75rem); line-height: 0.98; letter-spacing: -0.035em; }
+.hero h1 em, .step h3 span { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: 0; }
+.hero h1 em { color: var(--accent); display: block; font-size: 1.12em; line-height: 0.95; }
 .lede { font-size: clamp(1.1875rem, 2.2vw, 1.4375rem); line-height: 1.5; color: var(--muted); max-width: 30ch; margin-top: 22px; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; align-items: center; }
 .fine { margin-top: 16px; font-size: 0.9375rem; color: var(--muted); max-width: 44ch; }
