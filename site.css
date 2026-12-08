@@ -1,6 +1,6 @@
-/* Lettermoth site. Colours and type come from the app (src/theme/tokens.ts): one palette, one typeface. */
-@font-face { font-family: "Atkinson Hyperlegible"; src: url("fonts/Atkinson-400.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Atkinson Hyperlegible"; src: url("fonts/Atkinson-700.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+/* Lettermoth site. Colours come from the app (src/theme/tokens.ts). Type: Plus Jakarta Sans for headings and Inter for text, the same pair as roxendigital.com, both self-hosted (SIL OFL). */
+@font-face { font-family: "Jakarta"; src: url("fonts/jakarta.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter Local"; src: url("fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 
 :root {
   --accent: #4b3fd6;
@@ -22,9 +22,9 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body { margin: 0; font: 400 1.125rem/1.6 "Atkinson Hyperlegible", system-ui, sans-serif; color: var(--ink); background: var(--white); -webkit-font-smoothing: antialiased; }
+body { margin: 0; font: 400 1.125rem/1.6 "Inter Local", system-ui, sans-serif; color: var(--ink); background: var(--white); -webkit-font-smoothing: antialiased; }
 img { max-width: 100%; display: block; }
-h1, h2, h3 { font-weight: 700; margin: 0; letter-spacing: -0.02em; text-wrap: balance; }
+h1, h2, h3 { font-family: "Jakarta", system-ui, sans-serif; font-weight: 700; margin: 0; letter-spacing: -0.022em; word-spacing: 0.05em; text-wrap: balance; }
 p { margin: 0; text-wrap: pretty; }
 a { color: var(--accent); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
@@ -34,7 +34,7 @@ a { color: var(--accent); }
 .skip:focus { left: 12px; }
 
 /* Buttons and chips: one look everywhere */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: var(--accent); color: #fff; font: 700 1.0625rem/1 "Atkinson Hyperlegible", sans-serif; text-decoration: none; border: 0; cursor: pointer; transition: transform 0.25s var(--ease), background 0.2s; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: var(--accent); color: #fff; font: 700 1.0625rem/1 "Inter Local", sans-serif; text-decoration: none; border: 0; cursor: pointer; transition: transform 0.25s var(--ease), background 0.2s; }
 .btn:hover { background: var(--accent-deep); transform: translateY(-2px); }
 .btn:active { transform: translateY(0); }
 .btn.light { background: #fff; color: var(--ink); }
@@ -58,7 +58,7 @@ a { color: var(--accent); }
 /* Hero */
 .hero { position: relative; overflow: hidden; background: radial-gradient(120% 90% at 78% 12%, var(--tint-mid) 0%, var(--tint) 46%, #fff 100%); padding: 56px 0 40px; }
 .hero .wrap { display: grid; gap: 24px; grid-template-columns: 1fr; align-items: center; }
-.hero h1 { font-size: clamp(2.9rem, 8.4vw, 5.75rem); line-height: 0.98; letter-spacing: -0.035em; }
+.hero h1 { font-weight: 700; word-spacing: 0.06em; font-size: clamp(2.9rem, 8.4vw, 5.75rem); line-height: 0.98; letter-spacing: -0.03em; }
 .hero h1 em { font-style: normal; color: var(--accent); display: block; }
 .lede { font-size: clamp(1.1875rem, 2.2vw, 1.4375rem); line-height: 1.5; color: var(--muted); max-width: 30ch; margin-top: 22px; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; align-items: center; }
@@ -118,7 +118,7 @@ h2 { font-size: clamp(2.125rem, 5vw, 3.5rem); line-height: 1.04; }
 .game p { margin-top: 6px; color: var(--muted); }
 
 /* For the grown-up */
-.parents { background: var(--tint); }
+.parents { background: #fff; }
 .parents .wrap { display: grid; gap: 56px; grid-template-columns: 1fr; align-items: center; }
 .report { background: var(--ink); color: #fff; }
 .report .head { color: #fff; }
