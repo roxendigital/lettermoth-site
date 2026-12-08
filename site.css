@@ -1,4 +1,4 @@
-/* Lettermoth site. Colours come from the app (src/theme/tokens.ts). Type: Plus Jakarta Sans, same as the Sysdia and Noor sites. Self-hosted (SIL OFL). */
+/* Spellpark site. Colours come from the app (src/theme/tokens.ts). Type: Plus Jakarta Sans, same as the Sysdia and Noor sites. Self-hosted (SIL OFL). */
 @font-face { font-family: "Plus Jakarta Sans"; src: url("fonts/PlusJakartaSans-600.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
 @font-face { font-family: "Plus Jakarta Sans"; src: url("fonts/PlusJakartaSans-700.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Plus Jakarta Sans"; src: url("fonts/PlusJakartaSans-800.ttf") format("truetype"); font-weight: 800; font-style: normal; font-display: swap; }
@@ -81,7 +81,7 @@ a { color: var(--accent); }
 
 /* The name, spelled in tiles */
 .tiles { display: flex; gap: 5px; list-style: none; margin: 40px 0 0; padding: 0 0 38px; flex-wrap: nowrap; }
-.tile { width: clamp(28px, calc((100vw - 85px) / 10), 50px); aspect-ratio: 50 / 54; display: grid; place-items: center; border-radius: 11px; background: var(--wood); border-bottom: 4px solid var(--wood-edge); box-shadow: 0 8px 14px -8px rgba(27, 29, 58, 0.4); font-weight: 700; font-size: clamp(1.0625rem, 4vw, 1.5rem); color: var(--ink); transform: rotate(var(--r, 0deg)); animation: drop 0.7s var(--ease) both; animation-delay: calc(var(--i) * 70ms + 200ms); }
+.tile { width: clamp(28px, calc((100vw - 80px) / 9), 50px); aspect-ratio: 50 / 54; display: grid; place-items: center; border-radius: 11px; background: var(--wood); border-bottom: 4px solid var(--wood-edge); box-shadow: 0 8px 14px -8px rgba(27, 29, 58, 0.4); font-weight: 700; font-size: clamp(1.0625rem, 4vw, 1.5rem); color: var(--ink); transform: rotate(var(--r, 0deg)); animation: drop 0.7s var(--ease) both; animation-delay: calc(var(--i) * 70ms + 200ms); }
 .tile:nth-child(odd) { --r: -3deg; }
 .tile:nth-child(even) { --r: 2.5deg; }
 .tile:nth-child(3n) { --r: -1deg; }

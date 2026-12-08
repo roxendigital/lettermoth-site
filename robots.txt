@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://roxendigital.github.io/lettermoth-site/sitemap.xml
+Sitemap: https://roxendigital.github.io/spellpark-site/sitemap.xml
