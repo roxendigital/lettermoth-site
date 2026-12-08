@@ -223,7 +223,7 @@ footer nav a:hover, footer .foot-mail:hover { text-decoration: underline; }
 .foot-brand .brand img { border-radius: 12px; }
 .foot-brand p { margin-top: 16px; color: #dcdcf2; }
 .foot-mail { display: inline-block; margin-top: 18px; font-weight: 700; }
-.maker { margin-top: 56px; display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; justify-content: space-between; padding: 20px 24px; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 22px; background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(6px); }
+.maker { margin-top: 56px; display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; justify-content: space-between; }
 .maker-by { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 .maker-by span { color: #cfd0ea; }
 .maker-by img { height: 26px; width: auto; }
