@@ -190,14 +190,19 @@ h2 { font-size: clamp(2.125rem, 5vw, 3.5rem); line-height: 1.04; }
 
 /* Questions */
 .faq { background: var(--tint); }
-.qa { margin-top: 48px; max-width: 760px; }
-.qa details { border-top: 2px solid var(--tint-mid); }
-.qa details:last-child { border-bottom: 2px solid var(--tint-mid); }
-.qa summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 4px; font-weight: 700; font-size: 1.25rem; min-height: 64px; }
+.faq { padding: 72px 0; }
+.faq-grid { display: grid; gap: 32px; }
+.faq-intro p { margin-top: 12px; color: var(--muted); }
+.faq-mail { display: inline-block; margin-top: 14px; font-weight: 700; text-underline-offset: 4px; }
+.qa { display: grid; gap: 10px; }
+.qa details { background: #fff; border: 1px solid var(--line); border-radius: 20px; transition: box-shadow 0.25s var(--ease), border-color 0.2s; }
+.qa details:hover { border-color: var(--tint-mid); }
+.qa details[open] { border-color: var(--accent); box-shadow: 0 14px 28px -18px rgba(75, 63, 214, 0.5); }
+.qa summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 16px 14px 20px; font-weight: 700; font-size: 1.0625rem; line-height: 1.35; min-height: 56px; border-radius: 20px; }
 .qa summary::-webkit-details-marker { display: none; }
-.qa summary::after { content: ""; flex: none; width: 14px; height: 14px; border-right: 3px solid var(--accent); border-bottom: 3px solid var(--accent); transform: rotate(45deg) translateY(-3px); transition: transform 0.25s var(--ease); }
-.qa details[open] summary::after { transform: rotate(-135deg) translateY(-3px); }
-.qa details p { padding: 0 4px 24px; color: var(--muted); max-width: 62ch; }
+.qa summary::after { content: ""; flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--tint-strong) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10 16h12M16 10v12' stroke='%234b3fd6' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% no-repeat; transition: transform 0.3s var(--ease), background-color 0.2s; }
+.qa details[open] summary::after { transform: rotate(135deg); background-color: var(--tint-mid); }
+.qa details p { padding: 0 64px 18px 20px; color: var(--muted); max-width: 62ch; font-size: 1rem; line-height: 1.55; }
 
 /* Closing call */
 .closing { background: var(--accent); color: #fff; text-align: center; padding: 96px 0; }
@@ -228,6 +233,8 @@ footer nav a:hover, footer .foot-mail:hover { text-decoration: underline; }
 
 /* Wider screens */
 @media (min-width: 760px) {
+  .faq-grid { grid-template-columns: 0.8fr 1.4fr; gap: 64px; align-items: start; }
+  .faq-intro { position: sticky; top: 110px; }
   .foot { grid-template-columns: 1.6fr 1fr 1fr; }
   .foot-brand { grid-column: auto; }
   .net { display: block; margin-inline: auto; }
@@ -274,5 +281,5 @@ footer nav a:hover, footer .foot-mail:hover { text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .tile { animation: none; }
-  .btn, .qa summary::after { transition: none; }
+  .btn, .qa summary::after, .qa details { transition: none; }
 }
