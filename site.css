@@ -230,7 +230,7 @@ footer a { color: #fff; text-underline-offset: 3px; }
 }
 @media (min-width: 1000px) {
   .nav ul { display: flex; }
-  .plan.pro .key { display: block; width: 190px; right: -26px; top: -22px; }
+  .plan.pro .key { display: block; width: 150px; right: 28px; top: 26px; transform: rotate(8deg); }
   .hero { padding-top: 40px; padding-bottom: 56px; }
   .hero .wrap { grid-template-columns: 1.02fr 0.98fr; gap: 24px; }
   .stage { height: 740px; margin-top: 0; }
